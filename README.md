@@ -31,3 +31,4 @@ minikube start
 kubectl apply -f k8s/
 kubectl get pods,deployments,services
 ```
+Docker setup branch merged via pull request
