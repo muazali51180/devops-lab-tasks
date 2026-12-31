@@ -1,0 +1,1 @@
+{"description":"Small Node app for DevOps lab tasks","main":"index.js","name":"devops-lab-app","scripts":{"start":"node index.js","test":"node test.js"},"version":"1.0.0"}
