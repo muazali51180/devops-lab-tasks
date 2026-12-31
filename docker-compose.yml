@@ -1,0 +1,26 @@
+services:
+  app:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - PORT=3000
+      - DB_HOST=db
+      - CACHE_HOST=cache
+    depends_on:
+      - db
+      - cache
+  db:
+    image: postgres:16-alpine
+    environment:
+      - POSTGRES_USER=muaz
+      - POSTGRES_PASSWORD=labpassword
+      - POSTGRES_DB=devopslab
+    volumes:
+      - db-data:/var/lib/postgresql/data
+  cache:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+volumes:
+  db-data:
